@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ClipForge Studio — Desktop Gaming Highlight &amp; Vertical Video Publisher</title>
+  <meta name="description" content="ClipForge Studio is a personal Windows desktop tool for formatting local gameplay recordings into 9:16 vertical clips and uploading them to your own channel via YouTube API Services.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="index.html">
+        <span class="brand-badge">CF</span>
+        <span>ClipForge Studio</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html" class="active">Overview</a>
+        <a href="#workflow">How It Works</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="pill">Windows Desktop Creator Tool &middot; Powered by YouTube API Services</div>
+      <h1>Turn Local Gameplay Captures into Crisp 9:16 Vertical Highlights</h1>
+      <p>
+        ClipForge Studio is an independent Windows desktop utility developed by Hüseyin Demirbağ to streamline
+        local gameplay clip editing and direct publishing to the creator's own channel using authorized OAuth 2.0
+        access via YouTube Data API v3.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#workflow">Explore Workflow</a>
+        <a class="btn btn-secondary" href="privacy.html">Privacy Policy</a>
+        <a class="btn btn-secondary" href="terms.html">Terms of Service</a>
+      </div>
+    </section>
+
+    <section>
+      <h2>Core Capabilities</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Local Capture Monitoring</h3>
+          <p>Watches a local Windows folder (such as AMD Radeon ReLive captures) and detects newly saved gameplay recordings automatically.</p>
+        </div>
+        <div class="card">
+          <h3>Smart Highlight Selection</h3>
+          <p>Identifies clean, HUD-free gameplay highlights and cinematic moments without requiring manual timeline scrubbing.</p>
+        </div>
+        <div class="card">
+          <h3>9:16 FFmpeg Mastering</h3>
+          <p>Renders 1080&times;1920 60fps vertical videos with wide ambient framing, contrast-adaptive sharpening, and balanced audio normalization.</p>
+        </div>
+        <div class="card">
+          <h3>Authorized Channel Publishing</h3>
+          <p>Uploads finished vertical clips directly to the authenticated creator's own channel using official Google OAuth 2.0 and YouTube Data API v3.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="workflow">
+      <h2>How ClipForge Studio Works</h2>
+      <div class="steps">
+        <div class="card">
+          <div class="step-num">1</div>
+          <h3>One-Time OAuth 2.0 Sign-In</h3>
+          <p>The creator authorizes their own Google Account via standard Google OAuth 2.0 consent (`youtube.upload` and `youtube.readonly`). Tokens stay strictly on the local PC.</p>
+        </div>
+        <div class="card">
+          <div class="step-num">2</div>
+          <h3>Local Video Processing</h3>
+          <p>New gameplay recordings are probed, framed into 9:16 vertical format, sharpened, and audio-mastered locally via FFmpeg.</p>
+        </div>
+        <div class="card">
+          <div class="step-num">3</div>
+          <h3>Quota-Safe Upload Queue</h3>
+          <p>Rendered clips are tracked in a local SQLite database and uploaded via <code>youtube.videos.insert</code> while respecting daily API quota limits.</p>
+        </div>
+        <div class="card">
+          <div class="step-num">4</div>
+          <h3>Full Creator Control</h3>
+          <p>Creators can pause uploads, switch privacy settings (public, unlisted, private), inspect logs, or revoke Google access at any time.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="compliance-box">
+        <h3>
+          <span class="yt-tag">&#9654; YouTube API Services</span>
+          API Usage &amp; Policy Disclosure
+        </h3>
+        <p style="color: var(--muted); margin-bottom: 10px;">
+          ClipForge Studio uses <strong>YouTube API Services</strong> strictly to authenticate the creator's own channel
+          (<code>youtube.channels.list</code>) and upload the creator's own gameplay videos
+          (<code>youtube.videos.insert</code>). ClipForge Studio does not sell, share, or aggregate third-party YouTube user data.
+        </p>
+        <p style="color: var(--muted);">
+          By using ClipForge Studio, you agree to be bound by the
+          <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">YouTube Terms of Service</a>
+          and acknowledge the
+          <a href="https://www.google.com/policies/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.
+          You can review our <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms of Service</a> at any time,
+          or revoke access via
+          <a href="https://security.google.com/settings/security/permissions" target="_blank" rel="noopener noreferrer">Google Security Settings</a>.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Developer &amp; Contact</h2>
+      <div class="card">
+        <p>
+          <strong>Developer:</strong> Hüseyin Demirbağ (Independent Developer)<br>
+          <strong>Contact Email:</strong> <a href="mailto:cheat.flow.destek@gmail.com">cheat.flow.destek@gmail.com</a><br>
+          <strong>Location:</strong> Zafer Mah., Yıldırım Beyazıt 2. Cad. No: 27/B, 02600 Çelikhan, Adıyaman, Turkey
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>&copy; 2026 ClipForge Studio &middot; Independent Desktop Creator Tool by Hüseyin Demirbağ.</div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">YouTube Terms of Service</a>
+        <a href="https://www.google.com/policies/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — ClipForge Studio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="index.html">
+        <span class="brand-badge">CF</span>
+        <span>ClipForge Studio</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Overview</a>
+        <a href="privacy.html" class="active">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="legal-doc">
+      <h1>Privacy Policy</h1>
+      <div class="legal-meta">
+        Effective Date: December 30, 2026 &middot; Application: <strong>ClipForge Studio</strong> &middot; Operator: Hüseyin Demirbağ
+      </div>
+
+      <p>
+        This Privacy Policy explains how <strong>ClipForge Studio</strong> ("the Application", operated by independent developer
+        Hüseyin Demirbağ) accesses, uses, stores, and protects information when you use the desktop application to edit
+        and publish your own gameplay videos to YouTube.
+      </p>
+
+      <h2>1. Use of YouTube API Services &amp; Google Privacy Policy</h2>
+      <p>
+        ClipForge Studio uses <strong>YouTube API Services</strong> to authenticate your channel and upload videos on your behalf.
+        By using ClipForge Studio, you acknowledge and agree that your use of YouTube features is also governed by the
+        <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">YouTube Terms of Service</a> and the
+        <a href="https://www.google.com/policies/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>.
+      </p>
+
+      <h2>2. Google User Data &amp; API Scopes Accessed</h2>
+      <p>When you authorize ClipForge Studio via Google OAuth 2.0, the Application requests only the minimum scopes required to function:</p>
+      <ul>
+        <li><code>https://www.googleapis.com/auth/youtube.upload</code> — Used strictly to upload rendered vertical video files along with user-configured titles, descriptions, tags, and privacy status to your own authenticated YouTube channel via <code>youtube.videos.insert</code>.</li>
+        <li><code>https://www.googleapis.com/auth/youtube.readonly</code> — Used strictly to display your connected channel title and verify connection status inside the desktop application via <code>youtube.channels.list</code>.</li>
+      </ul>
+
+      <h2>3. How Information Is Used</h2>
+      <ul>
+        <li>To verify that your YouTube channel is connected and authorized for uploads.</li>
+        <li>To format your locally recorded gameplay clips into vertical 9:16 videos using FFmpeg on your local computer.</li>
+        <li>To upload finished videos to your own YouTube channel and record upload status (video ID, URL, timestamp) in a local SQLite database to prevent duplicate uploads and respect daily API quota limits.</li>
+      </ul>
+
+      <h2>4. Local Storage, Retention &amp; Zero Third-Party Sharing</h2>
+      <ul>
+        <li><strong>Local-Only Storage:</strong> OAuth 2.0 credentials (<code>youtube_token.json</code>), application settings, and upload history (<code>state.db</code>) are stored exclusively on your local Windows computer. ClipForge Studio does not operate a remote database collecting user YouTube data.</li>
+        <li><strong>No Sale or Advertising Use:</strong> ClipForge Studio never sells, rents, shares, or transfers Google user data or YouTube API data to third parties, data brokers, or advertising networks.</li>
+        <li><strong>Temporary Processing Files:</strong> Temporary video files created during local analysis or rendering are automatically deleted after processing completes.</li>
+        <li><strong>Retention &amp; Deletion:</strong> Local tokens and upload history remain only on your local machine until you delete them (by removing <code>youtube_token.json</code> and <code>state.db</code>) or uninstall the Application.</li>
+      </ul>
+
+      <h2>5. Revoking Access to Your Google Account</h2>
+      <p>
+        In addition to deleting local credentials from your computer, you can revoke ClipForge Studio's access to your
+        Google and YouTube data at any time through the
+        <a href="https://security.google.com/settings/security/permissions" target="_blank" rel="noopener noreferrer">Google Security Settings page</a>
+        (<code>https://security.google.com/settings/security/permissions</code>). Once revoked, the Application can no longer access your YouTube account or upload videos.
+      </p>
+
+      <h2>6. Cookies &amp; Device Information</h2>
+      <p>
+        This informational website does not use third-party advertising trackers or behavioral cookies. The desktop
+        application operates locally on Windows without placing tracking cookies on user browsers.
+      </p>
+
+      <h2>7. Security</h2>
+      <p>
+        All API requests between ClipForge Studio and Google/YouTube servers are encrypted in transit via HTTPS/TLS.
+        OAuth 2.0 tokens remain stored exclusively in the local user directory on the creator's machine.
+      </p>
+
+      <h2>8. Changes to This Privacy Policy</h2>
+      <p>
+        We may update this Privacy Policy to reflect changes in legal requirements, Google API Services policies, or
+        Application functionality. Updates will be posted on this page with an updated effective date.
+      </p>
+
+      <h2>9. Contact Information</h2>
+      <p>
+        If you have any questions about this Privacy Policy or data handling practices, please contact:<br>
+        <strong>Name:</strong> Hüseyin Demirbağ<br>
+        <strong>Email:</strong> <a href="mailto:cheat.flow.destek@gmail.com">cheat.flow.destek@gmail.com</a><br>
+        <strong>Address:</strong> Zafer Mah., Yıldırım Beyazıt 2. Cad. No: 27/B, 02600 Çelikhan, Adıyaman, Turkey
+      </p>
+    </article>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>&copy; 2026 ClipForge Studio &middot; Hüseyin Demirbağ.</div>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="https://www.google.com/policies/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
